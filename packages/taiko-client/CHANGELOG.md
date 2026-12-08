@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.10.0](https://github.com/taikoxyz/taiko-mono/compare/taiko-alethia-client-v2.9.0...taiko-alethia-client-v2.10.0) (2026-12-08)
+
+
+### Features
+
+* **taiko-client:** remove the --prover.zkOnlyProofs proof mode ([#22489](https://github.com/taikoxyz/taiko-mono/issues/22489)) ([adbfaf8](https://github.com/taikoxyz/taiko-mono/commit/adbfaf8f4b5997ba0a1b762aa5ca06bcac976a52))
+
+
+### Bug Fixes
+
+* **taiko-client:** return ErrEmptyProof instead of panicking on an empty raiko proof ([#22485](https://github.com/taikoxyz/taiko-mono/issues/22485)) ([e6a9583](https://github.com/taikoxyz/taiko-mono/commit/e6a9583d65a4bca77f2b7f8b25d8c5f25d165b46))
+
+
+### Chores
+
+* **taiko-client:** treat failed and cancelled raiko tasks as errors ([#22486](https://github.com/taikoxyz/taiko-mono/issues/22486)) ([912af39](https://github.com/taikoxyz/taiko-mono/commit/912af396b694ac849cad9ace5dead8cbdd33dd96))
+
 ## [2.9.0](https://github.com/taikoxyz/taiko-mono/compare/taiko-alethia-client-v2.8.0...taiko-alethia-client-v2.9.0) (2026-12-01)
 
 
